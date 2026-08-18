@@ -1,3 +1,4 @@
-resource "random_pet" "orbit_mascot" {
-  length = 3
+resource "random_string" "qa_marker" {
+  length  = 8
+  special = false
 }
